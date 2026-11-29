@@ -129,7 +129,16 @@ public class MainActivity extends AppCompatActivity {
 
             afficherFragment(new tozeur());
 
+        } else if (id == R.id.nav_sidibousaid) {
+
+        afficherFragment(new sidibousaid());
+
+    } else if (id == R.id.nav_tataouine) {
+
+            afficherFragment(new tataouine());
+
         }
+
 
         drawerLayout.closeDrawers();
 

@@ -2,7 +2,9 @@ package com.example.discovertunisia;
 import android.widget.EditText;
 import android.text.TextWatcher;
 import android.text.Editable;
+
 import android.os.Bundle;
+
 import android.view.MenuItem;
 
 import androidx.appcompat.app.ActionBarDrawerToggle;
@@ -94,14 +96,7 @@ public class MainActivity extends AppCompatActivity {
             public void afterTextChanged(Editable s) {
             }
         });
-
-        // Afficher la page Accueil au démarrage
-        if (savedInstanceState == null) {
-            afficherFragment(new AccueilFragment());
-        }
     }
-
-
 // 4. Au premier lancement, afficher l'accueil
 
         // Choisit le fragment qui correspond à l'élément cliqué
@@ -134,16 +129,7 @@ public class MainActivity extends AppCompatActivity {
 
             afficherFragment(new tozeur());
 
-        } else if (id == R.id.nav_sidibousaid) {
-
-        afficherFragment(new sidibousaid());
-
-    } else if (id == R.id.nav_tataouine) {
-
-            afficherFragment(new tataouine());
-
         }
-
 
         drawerLayout.closeDrawers();
 

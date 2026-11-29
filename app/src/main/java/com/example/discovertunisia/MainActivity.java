@@ -96,7 +96,14 @@ public class MainActivity extends AppCompatActivity {
             public void afterTextChanged(Editable s) {
             }
         });
+
+        // Afficher la page Accueil au démarrage
+        if (savedInstanceState == null) {
+            afficherFragment(new AccueilFragment());
+        }
     }
+
+
 // 4. Au premier lancement, afficher l'accueil
 
         // Choisit le fragment qui correspond à l'élément cliqué

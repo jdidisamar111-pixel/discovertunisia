@@ -1,6 +1,238 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#F5F7F2"
+    android:fillViewport="true">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez la Tunisie."
+            android:textColor="#54745B"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorez Béja🌿"
+            android:textColor="#263D2B"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez la beauté du nord-ouest de la Tunisie."
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Main Image -->
+        <ImageView
+            android:id="@+id/beja"
+            android:layout_width="match_parent"
+            android:layout_height="145dp"
+            android:src="@drawable/beja"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bejavue"
+            android:contentDescription=" Beja"/>
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="À propos de Béja."
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Béja est une belle région située au nord-ouest de la Tunisie, réputée pour ses paysages verdoyants, ses plaines agricoles et son patrimoine historique."
+            android:textColor="#666666"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Categories -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorer par catégorie"
+            android:textColor="#263D2B"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nature • Culture • Patrimoine"
+            android:textColor="#54745B"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Tourist Sites -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Les lieux populaires"
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Place 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/kasbah"
+                android:layout_width="match_parent"
+                android:layout_height="145dp"
+                android:src="@drawable/Kasbah_beja"
+                android:scaleType="centerCrop"
+                android:background="@drawable/kasbah_frame_beja"
+                android:contentDescription="Kasbah de Beja"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kasbah of Béja"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine historique"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez la forteresse historique et son patrimoine architectural.."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/medinaImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/medinaa"
+                android:scaleType="centerCrop"
+                android:background="@drawable/medina"
+                android:contentDescription="Médina de Béja"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Médina de Béja"
+                android:textColor="#263D2B"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine culturel"
+                android:textColor="#54745B"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez les ruelles traditionnelles de Béja, son architecture historique et sa culture locale."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/henchirImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/henchir"
+                android:scaleType="centerCrop"
+                android:background="@drawable/henchir_frame_beja"
+                android:contentDescription="henchir de Béja"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Henchir El Fouar"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine archéologique"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez les vestiges archéologiques de cette ancienne région."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

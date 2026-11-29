@@ -49,6 +49,20 @@
             android:icon="@android:drawable/ic_menu_info_details"
 
             android:title="Tozeur" />
+        <item
+
+            android:id="@+id/nav_sidibousaid"
+
+            android:icon="@android:drawable/ic_menu_info_details"
+
+            android:title="sidibousaid" />
+        <item
+
+            android:id="@+id/nav_tataouine"
+
+            android:icon="@android:drawable/ic_menu_info_details"
+
+            android:title="tataouine" />
 
     </group>
 

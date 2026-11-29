@@ -1,6 +1,7 @@
 package com.example.discovertunisia;
-
-
+import android.widget.EditText;
+import android.text.TextWatcher;
+import android.text.Editable;
 
 import android.os.Bundle;
 
@@ -37,13 +38,11 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
 
-
         // 1. La barre d'outils devient la barre d'action de l'activité
 
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
 
         setSupportActionBar(toolbar);
-
 
 
         // 2. Le bouton ☰ ouvre et ferme le menu latéral
@@ -59,24 +58,48 @@ public class MainActivity extends AppCompatActivity {
         boutonMenu.syncState();
 
 
-
         // 3. Un clic sur un élément du menu appelle ouvrirElement
+
 
         NavigationView navigationView = findViewById(R.id.navigationView);
 
-        navigationView.setNavigationItemSelectedListener(element -> ouvrirElement(element));
+        navigationView.setNavigationItemSelectedListener(
+                element -> ouvrirElement(element)
+        );
 
+        EditText rechercheVille = navigationView.getHeaderView(0)
+                .findViewById(R.id.rechercheVille);
 
+        rechercheVille.addTextChangedListener(new TextWatcher() {
 
-        // 4. Au premier lancement, afficher l'accueil
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
 
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
 
+                String texte = s.toString().toLowerCase().trim();
 
+                for (int i = 0; i < navigationView.getMenu().size(); i++) {
+
+                    MenuItem ville = navigationView.getMenu().getItem(i);
+
+                    boolean visible = ville.getTitle().toString()
+                            .toLowerCase().contains(texte);
+
+                    ville.setVisible(visible);
+                }
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+            }
+        });
     }
+// 4. Au premier lancement, afficher l'accueil
 
-
-
-    // Choisit le fragment qui correspond à l'élément cliqué
+        // Choisit le fragment qui correspond à l'élément cliqué
 
     private boolean ouvrirElement(MenuItem element) {
 

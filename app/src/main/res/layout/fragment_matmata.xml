@@ -1,6 +1,237 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez la Tunisie."
+            android:textColor="#54745B"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorez Matmata 🏜️"
+            android:textColor="#263D2B"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez la magie du sud tunisien."
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Main Image -->
+        <ImageView
+            android:id="@+id/matmata"
+            android:layout_width="match_parent"
+            android:layout_height="145dp"
+            android:src="@drawable/matmata"
+            android:scaleType="centerCrop"
+            android:contentDescription="Matmata"/>
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="À propos de Matmata."
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Matmata est une région située au sud de la Tunisie, célèbre pour ses maisons troglodytiques creusées dans la terre et ses paysages désertiques exceptionnels."
+            android:textColor="#666666"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Categories -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorer par catégorie"
+            android:textColor="#263D2B"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nature • Culture • Patrimoine"
+            android:textColor="#54745B"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Tourist Sites -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Les lieux populaires"
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Place 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/maisonsImage"
+                android:layout_width="match_parent"
+                android:layout_height="145dp"
+                android:src="@drawable/maisons_troglodytes"
+                android:scaleType="centerCrop"
+                android:contentDescription="Maisons troglodytiques"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Maisons troglodytiques"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine architectural"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez les maisons traditionnelles creusées dans la terre et leur architecture unique."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/sidiDrissImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/sidi_driss"
+                android:scaleType="centerCrop"
+                android:contentDescription="Hotel Sidi Driss"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hôtel Sidi Driss"
+                android:textColor="#263D2B"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Cinéma et patrimoine"
+                android:textColor="#54745B"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Visitez ce lieu célèbre qui a servi de décor pour certaines scènes du film Star Wars."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/villageImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/village_matmata"
+                android:scaleType="centerCrop"
+                android:contentDescription="Village de Matmata"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Village de Matmata"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Culture et tradition"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Explorez le village berbère, ses traditions et ses magnifiques paysages du sud tunisien."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

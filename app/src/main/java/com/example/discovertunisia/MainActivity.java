@@ -2,9 +2,7 @@ package com.example.discovertunisia;
 import android.widget.EditText;
 import android.text.TextWatcher;
 import android.text.Editable;
-
 import android.os.Bundle;
-
 import android.view.MenuItem;
 
 import androidx.appcompat.app.ActionBarDrawerToggle;

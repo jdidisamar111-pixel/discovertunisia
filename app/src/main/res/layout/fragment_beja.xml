@@ -110,7 +110,7 @@
                 android:id="@+id/kasbah"
                 android:layout_width="match_parent"
                 android:layout_height="145dp"
-                android:src="@drawable/Kasbah_beja"
+                android:src="@drawable/img_beja"
                 android:scaleType="centerCrop"
                 android:background="@drawable/kasbah_frame_beja"
                 android:contentDescription="Kasbah de Beja"/>

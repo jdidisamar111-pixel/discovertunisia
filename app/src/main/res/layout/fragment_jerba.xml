@@ -1,6 +1,232 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez la Tunisie."
+            android:textColor="#54745B"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorez Djerba 🌴"
+            android:textColor="#263D2B"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez la beauté de l'île des rêves."
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"/>
+
+        <ImageView
+            android:id="@+id/djerba"
+            android:layout_width="match_parent"
+            android:layout_height="145dp"
+            android:src="@drawable/djerba"
+            android:scaleType="centerCrop"
+            android:contentDescription="Djerba"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="À propos de Djerba."
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Djerba est une magnifique île située au sud-est de la Tunisie. Elle est célèbre pour ses plages, ses villages traditionnels et son patrimoine culturel."
+            android:textColor="#666666"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorer par catégorie"
+            android:textColor="#263D2B"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nature • Culture • Patrimoine"
+            android:textColor="#54745B"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Les lieux populaires"
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Place 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/houmtSoukImage"
+                android:layout_width="match_parent"
+                android:layout_height="145dp"
+                android:src="@drawable/houmt_souk"
+                android:scaleType="centerCrop"
+                android:contentDescription="Houmt Souk"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Houmt Souk"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine culturel"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez les marchés traditionnels et les belles ruelles de Houmt Souk."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/djerbahoodImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/djerbahood"
+                android:scaleType="centerCrop"
+                android:contentDescription="Djerbahood"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Djerbahood"
+                android:textColor="#263D2B"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Art et culture"
+                android:textColor="#54745B"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez les magnifiques peintures murales et les œuvres artistiques du village d'Erriadh."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/guellalaImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/guellala"
+                android:scaleType="centerCrop"
+                android:contentDescription="Guellala"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Guellala"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Artisanat traditionnel"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez la poterie traditionnelle et le savoir-faire artisanal de Guellala."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

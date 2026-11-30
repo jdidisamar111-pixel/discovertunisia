@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
@@ -46,7 +46,7 @@
             android:layout_width="match_parent"
             android:layout_height="190dp"
             android:layout_marginTop="16dp"
-            android:src="@drawable/vieuxport"
+            android:src="@drawable/bizerte"
             android:scaleType="centerCrop"
             android:contentDescription="Bizerte" />
 
@@ -109,12 +109,12 @@
             android:elevation="3dp">
 
             <ImageView
-                android:id="@+id/vieuxPortImage"
+                android:id="@+id/vieuxportImage"
                 android:layout_width="match_parent"
-                android:layout_height="160dp"
+                android:layout_height="145dp"
                 android:src="@drawable/vieuxport"
                 android:scaleType="centerCrop"
-                android:contentDescription="Vieux Port de Bizerte" />
+                android:contentDescription="Vieux Port de Bizerte"/>
 
             <TextView
                 android:layout_width="wrap_content"
@@ -157,7 +157,7 @@
                 android:id="@+id/medinaImage"
                 android:layout_width="match_parent"
                 android:layout_height="160dp"
-                android:src="@drawable/medinaa"
+                android:src="@drawable/ancien"
                 android:scaleType="centerCrop"
                 android:contentDescription="Médina de Bizerte" />
 

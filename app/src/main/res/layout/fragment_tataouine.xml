@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
+
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F5F7F2"
@@ -250,6 +254,291 @@
                 android:textColor="#54745B"
                 android:textSize="13sp"
                 android:layout_marginTop="5dp"/>
+    android:layout_height="match_parent"
+    android:background="#F5F7F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        tools:ignore="MissingConstraints">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez la Tunisie."
+            android:textColor="#54745B"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorez Tataouine"
+            android:textColor="#263D2B"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Découvrez les trésors du sud tunisien."
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"/>
+
+        <Button
+            android:id="@+id/btnFavoriVille"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♡ Ajouter tataouine aux favoris"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#54745B"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Main Image -->
+        <ImageView
+            android:id="@+id/tataouineImage"
+            android:layout_width="match_parent"
+            android:layout_height="145dp"
+            android:src="@drawable/ouledsoltane"
+            android:scaleType="centerCrop"
+            android:contentDescription="Tataouine"/>
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="À propos de Tataouine."
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tataouine est une ville située au sud de la Tunisie, célèbre pour ses paysages désertiques, ses villages berbères, ses ksour traditionnels et son patrimoine architectural unique."
+            android:textColor="#666666"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Categories -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explorer par catégorie"
+            android:textColor="#263D2B"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nature • Culture • Patrimoine"
+            android:textColor="#54745B"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Tourist Sites -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Les lieux populaires"
+            android:textColor="#263D2B"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Place 1 : Ksar Ouled Soltane -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/ouledSoltaneImage"
+                android:layout_width="match_parent"
+                android:layout_height="145dp"
+                android:src="@drawable/ouledsoltane"
+                android:scaleType="centerCrop"
+                android:contentDescription="Ksar Ouled Soltane"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ksar Ouled Soltane"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine historique"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez ce magnifique ksar traditionnel, célèbre pour ses ghorfas et son architecture berbère."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 2 : Chenini -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/cheniniImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/chenini"
+                android:scaleType="centerCrop"
+                android:contentDescription="Village de Chenini"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Village de Chenini"
+                android:textColor="#263D2B"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine culturel"
+                android:textColor="#54745B"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Explorez ce village berbère traditionnel construit sur une montagne et découvrez ses habitations anciennes."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 3 : Ksar Hadada -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/hadadaImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/hadada"
+                android:scaleType="centerCrop"
+                android:contentDescription="Ksar Hadada"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ksar Hadada"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine historique"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Visitez ce ksar traditionnel connu pour son architecture ancienne et son apparition dans le film Star Wars."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
+
+        <!-- Place 4 : Douiret -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/douiretImage"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/douiret"
+                android:scaleType="centerCrop"
+                android:contentDescription="Village de Douiret"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Village de Douiret"
+                android:textColor="#263D2B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catégorie : Patrimoine culturel"
+                android:textColor="#54745B"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez ce village berbère ancien, ses maisons traditionnelles et ses paysages magnifiques."
+                android:textColor="#777777"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+        </LinearLayout>
 
             <TextView
                 android:layout_width="match_parent"
@@ -334,6 +623,9 @@
 
         </LinearLayout>
 
+    </LinearLayout>
+
+</ScrollView>
     </LinearLayout>
 
 </ScrollView>

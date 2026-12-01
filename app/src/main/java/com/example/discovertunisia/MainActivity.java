@@ -109,6 +109,8 @@ public class MainActivity extends AppCompatActivity {
             return "Culture";
         } else if (itemId == R.id.nav_matmata || itemId == R.id.nav_tataouine) {
             return "Patrimoine";
+        } else if (itemId == R.id.nav_itineraires) {
+            return "Toutes";
         }
         return "Toutes";
     }
@@ -149,6 +151,8 @@ public class MainActivity extends AppCompatActivity {
             afficherFragment(new sidibousaid());
         } else if (id == R.id.nav_tataouine) {
             afficherFragment(new tataouine());
+        } else if (id == R.id.nav_itineraires) {
+            afficherFragment(new ItinerairesFragment());
         }
 
         drawerLayout.closeDrawers();

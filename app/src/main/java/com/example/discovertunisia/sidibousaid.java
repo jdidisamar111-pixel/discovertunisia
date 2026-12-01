@@ -1,14 +1,7 @@
-
 package com.example.discovertunisia;
 
-import android.content.SharedPreferences;
-import android.os.Bundle;
-import android.view.View;
-import android.widget.Button;
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
-
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -30,6 +23,7 @@ public class sidibousaid extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
+        // ===== Favoris =====
         Button btn = view.findViewById(R.id.btnFavoriVille);
         SharedPreferences prefs = requireContext().getSharedPreferences("MesFavoris", 0);
 
@@ -49,16 +43,8 @@ public class sidibousaid extends Fragment {
 
             prefs.edit().putStringSet("villes", liste).apply();
         });
-    }
 
-    private void actualiser(Button btn, boolean favori) {
-        btn.setText(favori ? "♥ Retirer des favoris" : "♡ Ajouter Sidi Bou Said aux favoris");
-    }
-
-    @Override
-    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
-        super.onViewCreated(view, savedInstanceState);
-
+        // ===== Géolocalisation =====
         // Coordonnées approximatives : à vérifier sur OpenStreetMap
         site cafe = new site(51, "Café des Délices", "", "Tunis", "Patrimoine", 36.8703, 10.3470);
         site palais = new site(52, "Palais Ennejma Ezzahra", "", "Tunis", "Culture", 36.8723, 10.3475);
@@ -69,16 +55,20 @@ public class sidibousaid extends Fragment {
         configurerBoutons(view, R.id.btnPortMaps, R.id.btnPortCarte, port);
     }
 
-    private void configurerBoutons(View view, int idExterne, int idIntegree, site site) {
+    private void actualiser(Button btn, boolean favori) {
+        btn.setText(favori ? "♥ Retirer des favoris" : "♡ Ajouter Sidi Bou Said aux favoris");
+    }
+
+    private void configurerBoutons(View view, int idExterne, int idIntegree, site s) {
         Button btnExterne = view.findViewById(idExterne);
-        btnExterne.setOnClickListener(v -> maputils.ouvrirDansCarte(requireContext(), site));
+        btnExterne.setOnClickListener(v -> maputils.ouvrirDansCarte(requireContext(), s));
 
         Button btnIntegree = view.findViewById(idIntegree);
         btnIntegree.setOnClickListener(v -> {
             Intent i = new Intent(requireContext(), CarteActivity.class);
-            i.putExtra("nom", site.getNom());
-            i.putExtra("lat", site.getLatitude());
-            i.putExtra("lng", site.getLongitude());
+            i.putExtra("nom", s.getNom());
+            i.putExtra("lat", s.getLatitude());
+            i.putExtra("lng", s.getLongitude());
             startActivity(i);
         });
     }

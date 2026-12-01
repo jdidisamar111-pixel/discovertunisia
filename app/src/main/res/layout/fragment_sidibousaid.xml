@@ -1,4 +1,4 @@
-
+<?xml version="1.0" encoding="utf-8"?>
 <ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -144,6 +144,20 @@
                 android:textSize="14sp"
                 android:layout_marginTop="7dp"/>
 
+            <Button
+                android:id="@+id/btnCafeMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnCafeCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Place 2 : Palais Ennejma Ezzahra -->
@@ -190,6 +204,20 @@
                 android:lineSpacingExtra="4dp"
                 android:layout_marginTop="8dp"/>
 
+            <Button
+                android:id="@+id/btnPalaisMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnPalaisCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Place 3 : Port de plaisance -->
@@ -234,6 +262,20 @@
                 android:textColor="#777777"
                 android:textSize="14sp"
                 android:layout_marginTop="7dp"/>
+
+            <Button
+                android:id="@+id/btnPortMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnPortCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
 
         </LinearLayout>
 

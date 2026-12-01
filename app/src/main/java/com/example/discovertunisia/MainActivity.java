@@ -153,6 +153,8 @@ public class MainActivity extends AppCompatActivity {
             afficherFragment(new tataouine());
         } else if (id == R.id.nav_itineraires) {
             afficherFragment(new ItinerairesFragment());
+        } else if (id == R.id.nav_itineraires) {
+            afficherFragment(new ItinerairesFragment());
         }
 
 

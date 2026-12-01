@@ -12,7 +12,6 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -147,6 +146,20 @@
                 android:lineSpacingExtra="4dp"
                 android:layout_marginTop="8dp"/>
 
+            <Button
+                android:id="@+id/btnRibatMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnRibatCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Lieu 2 : Mausolée -->
@@ -193,6 +206,20 @@
                 android:lineSpacingExtra="4dp"
                 android:layout_marginTop="8dp"/>
 
+            <Button
+                android:id="@+id/btnMausoleeMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnMausoleeCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Lieu 3 : Marina -->
@@ -238,6 +265,20 @@
                 android:textSize="14sp"
                 android:lineSpacingExtra="4dp"
                 android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btnMarinaMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnMarinaCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
 
         </LinearLayout>
 

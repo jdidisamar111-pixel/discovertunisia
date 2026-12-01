@@ -1,5 +1,4 @@
-
-
+<?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
@@ -151,6 +150,20 @@
                 android:textSize="14sp"
                 android:layout_marginTop="7dp"/>
 
+            <Button
+                android:id="@+id/btnChebikaMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnChebikaCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Place 2 : Tamerza -->
@@ -197,6 +210,20 @@
                 android:lineSpacingExtra="4dp"
                 android:layout_marginTop="8dp"/>
 
+            <Button
+                android:id="@+id/btnTamerzaMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnTamerzaCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Place 3 : Ong Jmel -->
@@ -242,9 +269,23 @@
                 android:textSize="14sp"
                 android:layout_marginTop="7dp"/>
 
+            <Button
+                android:id="@+id/btnOngJmelMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnOngJmelCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
-        <!-- Place 4 : Medina de Tozeur -->
+        <!-- Place 4 : Médina de Tozeur -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -286,6 +327,20 @@
                 android:textColor="#777777"
                 android:textSize="14sp"
                 android:layout_marginTop="7dp"/>
+
+            <Button
+                android:id="@+id/btnMedinaMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnMedinaCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
 
         </LinearLayout>
 

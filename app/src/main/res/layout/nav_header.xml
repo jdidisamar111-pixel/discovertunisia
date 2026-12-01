@@ -15,5 +15,10 @@
         android:singleLine="true"
         android:inputType="text"
         android:drawableStart="@android:drawable/ic_menu_search" />
+    <Spinner
+        android:id="@+id/spinnerCategorie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
 
 </LinearLayout>

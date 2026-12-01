@@ -10,11 +10,13 @@
         android:id="@+id/rechercheVille"
         android:layout_width="match_parent"
         android:layout_height="50dp"
-        android:hint="Rechercher une ville..."
+        android:hint="@string/rechercher"
         android:padding="10dp"
         android:singleLine="true"
         android:inputType="text"
+        android:importantForAutofill="no"
         android:drawableStart="@android:drawable/ic_menu_search" />
+
     <Spinner
         android:id="@+id/spinnerCategorie"
         android:layout_width="match_parent"

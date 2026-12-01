@@ -40,6 +40,16 @@
             android:textSize="14sp"
             android:layout_marginTop="5dp" />
 
+        <Button
+            android:id="@+id/btnFavoriVille"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♡ Ajouter Bizerte aux favoris"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#54745B"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"/>
+
         <!-- Main Image -->
         <ImageView
             android:id="@+id/bizerte"

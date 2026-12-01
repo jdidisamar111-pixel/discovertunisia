@@ -12,7 +12,6 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -33,6 +32,16 @@
             android:gravity="center"
             android:layout_marginTop="8dp"
             android:layout_marginBottom="18dp"/>
+
+        <Button
+            android:id="@+id/btnFavoriVille"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♡ Ajouter monastir aux favoris"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#54745B"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"/>
 
         <!-- Image principale -->
         <ImageView
@@ -229,178 +238,6 @@
                 android:src="@drawable/marina"
                 android:scaleType="centerCrop"
                 android:contentDescription="Marina de Monastir"/>
-    android:layout_height="match_parent"
-    android:background="#F5F5EF"
-    android:fillViewport="true">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="16dp">
-
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="DISCOVER TUNISIA"
-            android:textColor="#536B58"
-            android:textSize="14sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.15"
-            android:gravity="center"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Explorez Monastir"
-            android:textColor="#263B2B"
-            android:textSize="28sp"
-            android:textStyle="bold"
-            android:gravity="center"
-            android:layout_marginTop="8dp"
-            android:layout_marginBottom="18dp"/>
-
-        <Button
-            android:id="@+id/btnFavoriVille"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="♡ Ajouter monastir aux favoris"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#54745B"
-            android:layout_marginTop="15dp"
-            android:layout_marginBottom="15dp"/>
-
-        <!-- Image principale -->
-        <ImageView
-            android:layout_width="match_parent"
-            android:layout_height="210dp"
-            android:src="@drawable/monastir"
-            android:scaleType="centerCrop"
-            android:contentDescription="Vue de la ville de Monastir"/>
-
-        <!-- About Monastir -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="À propos de Monastir"
-            android:textColor="#263B2B"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:layout_marginTop="22dp"
-            android:layout_marginBottom="10dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Monastir est une magnifique ville côtière de l'est de la Tunisie, connue pour son riche patrimoine historique, ses monuments emblématiques, ses plages dorées et son magnifique port de plaisance."
-            android:textColor="#555555"
-            android:textSize="15sp"
-            android:lineSpacingExtra="5dp"/>
-
-        <!-- Catégories -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Explorer par catégorie"
-            android:textColor="#263B2B"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:layout_marginTop="22dp"
-            android:layout_marginBottom="12dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Nature     •     Culture     •     Patrimoine"
-            android:textColor="#536B58"
-            android:textSize="15sp"
-            android:textStyle="bold"
-            android:padding="12dp"
-            android:background="#E5EBDD"/>
-
-        <!-- Lieux populaires -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Lieux populaires"
-            android:textColor="#263B2B"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:layout_marginTop="24dp"
-            android:layout_marginBottom="14dp"/>
-
-        <!-- Lieu 1 : Ribat -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:elevation="3dp"
-            android:padding="12dp"
-            android:layout_marginBottom="16dp">
-
-            <ImageView
-                android:layout_width="match_parent"
-                android:layout_height="190dp"
-                android:src="@drawable/ribat"
-                android:scaleType="centerCrop"
-                android:contentDescription="Ribat de Monastir"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Ribat de Monastir"
-                android:textColor="#263B2B"
-                android:textSize="19sp"
-                android:textStyle="bold"
-                android:layout_marginTop="12dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Catégorie : Patrimoine historique"
-                android:textColor="#536B58"
-                android:textSize="13sp"
-                android:textStyle="bold"
-                android:layout_marginTop="5dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Découvrez cette ancienne forteresse historique et admirez son architecture ainsi que sa magnifique vue sur la mer."
-                android:textColor="#555555"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp"
-                android:layout_marginTop="8dp"/>
-
-        </LinearLayout>
-
-        <!-- Lieu 2 : Mausolée -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:elevation="3dp"
-            android:padding="12dp"
-            android:layout_marginBottom="16dp">
-
-            <ImageView
-                android:layout_width="match_parent"
-                android:layout_height="190dp"
-                android:src="@drawable/habibbourgiba"
-                android:scaleType="centerCrop"
-                android:contentDescription="Mausolée Habib Bourguiba"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Mausolée Habib Bourguiba"
-                android:textColor="#263B2B"
-                android:textSize="19sp"
-                android:textStyle="bold"
-                android:layout_marginTop="12dp"/>
 
             <TextView
                 android:layout_width="match_parent"
@@ -442,75 +279,6 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="Voir sur la carte" />
-
-        </LinearLayout>
-
-    </LinearLayout>
-
-</ScrollView>
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Catégorie : Patrimoine culturel"
-                android:textColor="#536B58"
-                android:textSize="13sp"
-                android:textStyle="bold"
-                android:layout_marginTop="5dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Visitez ce monument remarquable avec son grand dôme doré et ses deux minarets, symbole de l'histoire tunisienne."
-                android:textColor="#555555"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp"
-                android:layout_marginTop="8dp"/>
-
-        </LinearLayout>
-
-        <!-- Lieu 3 : Marina -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:elevation="3dp"
-            android:padding="12dp"
-            android:layout_marginBottom="16dp">
-
-            <ImageView
-                android:layout_width="match_parent"
-                android:layout_height="190dp"
-                android:src="@drawable/marina"
-                android:scaleType="centerCrop"
-                android:contentDescription="Marina de Monastir"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Marina de Monastir"
-                android:textColor="#263B2B"
-                android:textSize="19sp"
-                android:textStyle="bold"
-                android:layout_marginTop="12dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Catégorie : Nature et loisirs"
-                android:textColor="#536B58"
-                android:textSize="13sp"
-                android:textStyle="bold"
-                android:layout_marginTop="5dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Profitez d'une promenade au bord de la mer, admirez les bateaux et découvrez l'atmosphère agréable du port de plaisance."
-                android:textColor="#555555"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp"
-                android:layout_marginTop="8dp"/>
 
         </LinearLayout>
 

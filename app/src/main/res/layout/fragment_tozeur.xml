@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-
-
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F5F7F2"
@@ -43,6 +39,16 @@
             android:textColor="#777777"
             android:textSize="14sp"
             android:layout_marginTop="5dp"/>
+
+        <Button
+            android:id="@+id/btnFavoriVille"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♡ Ajouter Tozeur aux favoris"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#54745B"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"/>
 
         <!-- Main Image -->
         <ImageView
@@ -254,291 +260,6 @@
                 android:textColor="#54745B"
                 android:textSize="13sp"
                 android:layout_marginTop="5dp"/>
-    android:layout_height="match_parent"
-    android:background="#F5F7F2"
-    android:fillViewport="true">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="16dp"
-        tools:ignore="MissingConstraints">
-
-        <!-- Header -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Découvrez la Tunisie."
-            android:textColor="#54745B"
-            android:textStyle="bold"
-            android:textSize="14sp"
-            android:letterSpacing="0.15"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Explorez Tozeur"
-            android:textColor="#263D2B"
-            android:textSize="29sp"
-            android:textStyle="bold"
-            android:layout_marginTop="10dp"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Découvrez les trésors du sud-ouest tunisien."
-            android:textColor="#777777"
-            android:textSize="14sp"
-            android:layout_marginTop="5dp"/>
-
-        <Button
-            android:id="@+id/btnFavoriVille"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="♡ Ajouter Tozeur aux favoris"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#54745B"
-            android:layout_marginTop="15dp"
-            android:layout_marginBottom="15dp"/>
-
-        <!-- Main Image -->
-        <ImageView
-            android:id="@+id/tozeurImage"
-            android:layout_width="match_parent"
-            android:layout_height="145dp"
-            android:src="@drawable/atika"
-            android:scaleType="centerCrop"
-            android:contentDescription="Tozeur"/>
-
-        <!-- Description -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="À propos de Tozeur."
-            android:textColor="#263D2B"
-            android:textSize="21sp"
-            android:textStyle="bold"
-            android:layout_marginTop="22dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Tozeur est une magnifique ville du sud-ouest de la Tunisie, célèbre pour ses oasis, ses palmeraies, ses paysages désertiques et son architecture traditionnelle en briques."
-            android:textColor="#666666"
-            android:textSize="15sp"
-            android:lineSpacingExtra="5dp"
-            android:layout_marginTop="8dp"/>
-
-        <!-- Categories -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Explorer par catégorie"
-            android:textColor="#263D2B"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:layout_marginTop="24dp"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Nature • Culture • Patrimoine"
-            android:textColor="#54745B"
-            android:textSize="14sp"
-            android:layout_marginTop="10dp"/>
-
-        <!-- Tourist Sites -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Les lieux populaires"
-            android:textColor="#263D2B"
-            android:textSize="21sp"
-            android:textStyle="bold"
-            android:layout_marginTop="24dp"
-            android:layout_marginBottom="12dp"/>
-
-        <!-- Place 1 : Chebika -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:padding="14dp"
-            android:layout_marginBottom="12dp"
-            android:elevation="3dp">
-
-            <ImageView
-                android:id="@+id/chebikaImage"
-                android:layout_width="match_parent"
-                android:layout_height="145dp"
-                android:src="@drawable/chebika"
-                android:scaleType="centerCrop"
-                android:contentDescription="Oasis de Chebika"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Oasis de Chebika"
-                android:textColor="#263D2B"
-                android:textSize="19sp"
-                android:textStyle="bold"
-                android:layout_marginTop="10dp"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Catégorie : Patrimoine naturel"
-                android:textColor="#54745B"
-                android:textSize="13sp"
-                android:layout_marginTop="5dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Découvrez cette magnifique oasis de montagne, ses sources d'eau et ses paysages naturels exceptionnels."
-                android:textColor="#777777"
-                android:textSize="14sp"
-                android:layout_marginTop="7dp"/>
-
-        </LinearLayout>
-
-        <!-- Place 2 : Tamerza -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:padding="14dp"
-            android:layout_marginBottom="12dp"
-            android:elevation="3dp">
-
-            <ImageView
-                android:id="@+id/tamerzaImage"
-                android:layout_width="match_parent"
-                android:layout_height="160dp"
-                android:src="@drawable/tamerza"
-                android:scaleType="centerCrop"
-                android:contentDescription="Tamerza"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Oasis de Tamerza"
-                android:textColor="#263D2B"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:layout_marginTop="12dp"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Catégorie : Patrimoine naturel"
-                android:textColor="#54745B"
-                android:textSize="14sp"
-                android:layout_marginTop="6dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Visitez les célèbres cascades de Tamerza et admirez les magnifiques paysages de montagne."
-                android:textColor="#777777"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp"
-                android:layout_marginTop="8dp"/>
-
-        </LinearLayout>
-
-        <!-- Place 3 : Ong Jmel -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:padding="14dp"
-            android:layout_marginBottom="12dp"
-            android:elevation="3dp">
-
-            <ImageView
-                android:id="@+id/ongJamelImage"
-                android:layout_width="match_parent"
-                android:layout_height="160dp"
-                android:src="@drawable/ongjamel"
-                android:scaleType="centerCrop"
-                android:contentDescription="Ong Jmel"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Ong Jmel"
-                android:textColor="#263D2B"
-                android:textSize="19sp"
-                android:textStyle="bold"
-                android:layout_marginTop="10dp"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Catégorie : Patrimoine naturel et cinéma"
-                android:textColor="#54745B"
-                android:textSize="13sp"
-                android:layout_marginTop="5dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Explorez ce site désertique spectaculaire, célèbre pour ses paysages et ses décors du film Star Wars."
-                android:textColor="#777777"
-                android:textSize="14sp"
-                android:layout_marginTop="7dp"/>
-
-        </LinearLayout>
-
-        <!-- Place 4 : Medina de Tozeur -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:padding="14dp"
-            android:layout_marginBottom="12dp"
-            android:elevation="3dp">
-
-            <ImageView
-                android:id="@+id/atikaImage"
-                android:layout_width="match_parent"
-                android:layout_height="160dp"
-                android:src="@drawable/atika"
-                android:scaleType="centerCrop"
-                android:contentDescription="Médina de Tozeur"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Médina de Tozeur"
-                android:textColor="#263D2B"
-                android:textSize="19sp"
-                android:textStyle="bold"
-                android:layout_marginTop="10dp"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Catégorie : Patrimoine culturel"
-                android:textColor="#54745B"
-                android:textSize="13sp"
-                android:layout_marginTop="5dp"/>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Découvrez les ruelles de la vieille ville et son architecture traditionnelle en briques décoratives."
-                android:textColor="#777777"
-                android:textSize="14sp"
-                android:layout_marginTop="7dp"/>
-
-        </LinearLayout>
 
             <TextView
                 android:layout_width="match_parent"
@@ -623,9 +344,6 @@
 
         </LinearLayout>
 
-    </LinearLayout>
-
-</ScrollView>
     </LinearLayout>
 
 </ScrollView>

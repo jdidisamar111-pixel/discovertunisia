@@ -155,6 +155,13 @@ public class MainActivity extends AppCompatActivity {
             afficherFragment(new ItinerairesFragment());
         }
 
+
+        else if (element.getItemId() == R.id.nav_favoris) {
+            afficherFragment(new MesFavorisFragment());
+        }
+
+
+
         drawerLayout.closeDrawers();
         return true;
     }

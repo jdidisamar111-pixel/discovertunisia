@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnCreerItineraire"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Créer un itinéraire" />
+
+    <TextView
+        android:id="@+id/tvTitreSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Mes itinéraires"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvListeItinerairesVide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Aucun itinéraire enregistré. Cliquez sur Créer un itinéraire."
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/listViewItineraires"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginTop="8dp" />
+
+    <LinearLayout
+        android:id="@+id/zoneDetailItineraire"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvItineraireActif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Parcours sélectionné"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAjouterSite"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ajouter un site" />
+
+            <Button
+                android:id="@+id/btnSauvegarderItineraire"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Sauvegarder" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvSitesVides"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Aucun site dans cet itinéraire."
+            android:visibility="gone" />
+
+        <ListView
+            android:id="@+id/listViewSitesItineraire"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

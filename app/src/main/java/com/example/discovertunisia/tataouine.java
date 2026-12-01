@@ -19,14 +19,16 @@ public class tataouine extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Noms et coordonnées à vérifier / adapter selon ton XML
-        site site1 = new site(61, "Ksar Ouled Soltane", "", "Tataouine", "Patrimoine", 32.8700, 10.4600);
-        site site2 = new site(62, "Chenini", "", "Tataouine", "Patrimoine", 32.9100, 10.2830);
-        site site3 = new site(63, "Ksar Ghilane", "", "Tataouine", "Nature", 32.9900, 9.6300);
+        // Coordonnées approximatives : à vérifier sur OpenStreetMap
+        site ouledSoltane = new site(61, "Ksar Ouled Soltane", "", "Tataouine", "Patrimoine", 32.8700, 10.4600);
+        site chenini = new site(62, "Village de Chenini", "", "Tataouine", "Culture", 32.9100, 10.2830);
+        site hadada = new site(63, "Ksar Hadada", "", "Tataouine", "Patrimoine", 32.7500, 10.3500);
+        site douiret = new site(64, "Village de Douiret", "", "Tataouine", "Culture", 32.8600, 10.2000);
 
-        configurerBoutons(view, R.id.btn1Maps, R.id.btn1Carte, site1);
-        configurerBoutons(view, R.id.btn2Maps, R.id.btn2Carte, site2);
-        configurerBoutons(view, R.id.btn3Maps, R.id.btn3Carte, site3);
+        configurerBoutons(view, R.id.btnSoltaneMaps, R.id.btnSoltaneCarte, ouledSoltane);
+        configurerBoutons(view, R.id.btnCheniniMaps, R.id.btnCheniniCarte, chenini);
+        configurerBoutons(view, R.id.btnHadadaMaps, R.id.btnHadadaCarte, hadada);
+        configurerBoutons(view, R.id.btnDouiretMaps, R.id.btnDouiretCarte, douiret);
     }
 
     private void configurerBoutons(View view, int idExterne, int idIntegree, site site) {

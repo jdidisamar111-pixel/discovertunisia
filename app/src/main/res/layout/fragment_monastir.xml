@@ -34,16 +34,6 @@
             android:layout_marginTop="8dp"
             android:layout_marginBottom="18dp"/>
 
-        <Button
-            android:id="@+id/btnFavoriVille"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="♡ Ajouter monastir aux favoris"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#54745B"
-            android:layout_marginTop="15dp"
-            android:layout_marginBottom="15dp"/>
-
         <!-- Image principale -->
         <ImageView
             android:layout_width="match_parent"

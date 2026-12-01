@@ -19,14 +19,16 @@ public class tozeur extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Noms et coordonnées à vérifier / adapter selon ton XML
-        site site1 = new site(71, "Médina de Tozeur (Ouled el Hadef)", "", "Tozeur", "Culture", 33.9190, 8.1330);
-        site site2 = new site(72, "Chebika", "", "Tozeur", "Nature", 34.3170, 7.9310);
-        site site3 = new site(73, "Chott el Jérid", "", "Tozeur", "Nature", 33.7000, 8.4000);
+        // Coordonnées approximatives : à vérifier sur OpenStreetMap
+        site chebika = new site(71, "Oasis de Chebika", "", "Tozeur", "Nature", 34.3170, 7.9310);
+        site tamerza = new site(72, "Oasis de Tamerza", "", "Tozeur", "Nature", 34.3890, 7.9400);
+        site ongJmel = new site(73, "Ong Jmel", "", "Tozeur", "Nature", 33.9500, 7.8500);
+        site medina = new site(74, "Médina de Tozeur", "", "Tozeur", "Culture", 33.9190, 8.1330);
 
-        configurerBoutons(view, R.id.btn1Maps, R.id.btn1Carte, site1);
-        configurerBoutons(view, R.id.btn2Maps, R.id.btn2Carte, site2);
-        configurerBoutons(view, R.id.btn3Maps, R.id.btn3Carte, site3);
+        configurerBoutons(view, R.id.btnChebikaMaps, R.id.btnChebikaCarte, chebika);
+        configurerBoutons(view, R.id.btnTamerzaMaps, R.id.btnTamerzaCarte, tamerza);
+        configurerBoutons(view, R.id.btnOngJmelMaps, R.id.btnOngJmelCarte, ongJmel);
+        configurerBoutons(view, R.id.btnMedinaMaps, R.id.btnMedinaCarte, medina);
     }
 
     private void configurerBoutons(View view, int idExterne, int idIntegree, site site) {

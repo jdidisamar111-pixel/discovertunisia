@@ -19,14 +19,14 @@ public class monastir extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Noms et coordonnées à vérifier / adapter selon ton XML
-        site site1 = new site(41, "Ribat de Monastir", "", "Monastir", "Patrimoine", 35.7769, 10.8353);
-        site site2 = new site(42, "Mausolée de Bourguiba", "", "Monastir", "Culture", 35.7700, 10.8260);
-        site site3 = new site(43, "Plage de Monastir", "", "Monastir", "Plage", 35.7780, 10.8290);
+        // Coordonnées approximatives : à vérifier sur OpenStreetMap
+        site ribat = new site(41, "Ribat de Monastir", "", "Monastir", "Patrimoine", 35.7769, 10.8353);
+        site mausolee = new site(42, "Mausolée Habib Bourguiba", "", "Monastir", "Culture", 35.7700, 10.8260);
+        site marina = new site(43, "Marina de Monastir", "", "Monastir", "Nature", 35.7790, 10.8330);
 
-        configurerBoutons(view, R.id.btn1Maps, R.id.btn1Carte, site1);
-        configurerBoutons(view, R.id.btn2Maps, R.id.btn2Carte, site2);
-        configurerBoutons(view, R.id.btn3Maps, R.id.btn3Carte, site3);
+        configurerBoutons(view, R.id.btnRibatMaps, R.id.btnRibatCarte, ribat);
+        configurerBoutons(view, R.id.btnMausoleeMaps, R.id.btnMausoleeCarte, mausolee);
+        configurerBoutons(view, R.id.btnMarinaMaps, R.id.btnMarinaCarte, marina);
     }
 
     private void configurerBoutons(View view, int idExterne, int idIntegree, site site) {

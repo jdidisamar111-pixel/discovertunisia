@@ -19,14 +19,14 @@ public class matmata extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Noms et coordonnées à vérifier / adapter selon ton XML
-        site site1 = new site(31, "Maisons troglodytes de Matmata", "", "Gabès", "Patrimoine", 33.5439, 9.9672);
-        site site2 = new site(32, "Tamezret", "", "Gabès", "Culture", 33.5400, 9.8780);
-        site site3 = new site(33, "Toujane", "", "Gabès", "Nature", 33.5800, 10.0300);
+        // Coordonnées approximatives : à vérifier sur OpenStreetMap
+        site maisons = new site(31, "Maisons troglodytiques de Matmata", "", "Gabès", "Patrimoine", 33.5439, 9.9672);
+        site sidiDriss = new site(32, "Hôtel Sidi Driss", "", "Gabès", "Patrimoine", 33.5445, 9.9690);
+        site village = new site(33, "Village de Matmata", "", "Gabès", "Culture", 33.5440, 9.9680);
 
-        configurerBoutons(view, R.id.btn1Maps, R.id.btn1Carte, site1);
-        configurerBoutons(view, R.id.btn2Maps, R.id.btn2Carte, site2);
-        configurerBoutons(view, R.id.btn3Maps, R.id.btn3Carte, site3);
+        configurerBoutons(view, R.id.btnMaisonsMaps, R.id.btnMaisonsCarte, maisons);
+        configurerBoutons(view, R.id.btnSidiDrissMaps, R.id.btnSidiDrissCarte, sidiDriss);
+        configurerBoutons(view, R.id.btnVillageMaps, R.id.btnVillageCarte, village);
     }
 
     private void configurerBoutons(View view, int idExterne, int idIntegree, site site) {

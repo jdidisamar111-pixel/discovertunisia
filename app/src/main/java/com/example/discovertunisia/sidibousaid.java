@@ -19,14 +19,14 @@ public class sidibousaid extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Noms et coordonnées à vérifier / adapter selon ton XML
-        site site1 = new site(51, "Café des Nattes", "", "Tunis", "Culture", 36.8700, 10.3413);
-        site site2 = new site(52, "Port de Sidi Bou Saïd", "", "Tunis", "Culture", 36.8710, 10.3470);
-        site site3 = new site(53, "Ennejma Ezzahra", "", "Tunis", "Patrimoine", 36.8723, 10.3475);
+        // Coordonnées approximatives : à vérifier sur OpenStreetMap
+        site cafe = new site(51, "Café des Délices", "", "Tunis", "Patrimoine", 36.8703, 10.3470);
+        site palais = new site(52, "Palais Ennejma Ezzahra", "", "Tunis", "Culture", 36.8723, 10.3475);
+        site port = new site(53, "Port de plaisance de Sidi Bou Saïd", "", "Tunis", "Nature", 36.8680, 10.3510);
 
-        configurerBoutons(view, R.id.btn1Maps, R.id.btn1Carte, site1);
-        configurerBoutons(view, R.id.btn2Maps, R.id.btn2Carte, site2);
-        configurerBoutons(view, R.id.btn3Maps, R.id.btn3Carte, site3);
+        configurerBoutons(view, R.id.btnCafeMaps, R.id.btnCafeCarte, cafe);
+        configurerBoutons(view, R.id.btnPalaisMaps, R.id.btnPalaisCarte, palais);
+        configurerBoutons(view, R.id.btnPortMaps, R.id.btnPortCarte, port);
     }
 
     private void configurerBoutons(View view, int idExterne, int idIntegree, site site) {

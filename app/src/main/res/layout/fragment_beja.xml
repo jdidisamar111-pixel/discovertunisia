@@ -140,6 +140,20 @@
                 android:textSize="14sp"
                 android:layout_marginTop="7dp"/>
 
+            <Button
+                android:id="@+id/btnKasbahMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnKasbahCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Place 2 -->
@@ -187,6 +201,20 @@
                 android:lineSpacingExtra="4dp"
                 android:layout_marginTop="8dp"/>
 
+            <Button
+                android:id="@+id/btnMedinaMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnMedinaCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
+
         </LinearLayout>
 
         <!-- Place 3 -->
@@ -206,6 +234,7 @@
                 android:scaleType="centerCrop"
                 android:background="@drawable/henchir_frame_beja"
                 android:contentDescription="henchir de Béja"/>
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -230,6 +259,20 @@
                 android:textColor="#777777"
                 android:textSize="14sp"
                 android:layout_marginTop="7dp"/>
+
+            <Button
+                android:id="@+id/btnHenchirMaps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ouvrir dans Maps" />
+
+            <Button
+                android:id="@+id/btnHenchirCarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Voir sur la carte" />
 
         </LinearLayout>
 

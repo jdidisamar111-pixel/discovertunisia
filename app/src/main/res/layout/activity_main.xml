@@ -36,7 +36,7 @@
 
             android:layout_height="?attr/actionBarSize"
 
-            android:background="#1D4ED8"
+            android:background="#664FA2"
 
             android:theme="@style/ThemeOverlay.Material3.Dark.ActionBar"
 
